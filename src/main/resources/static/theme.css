@@ -1,0 +1,5 @@
+:root{
+  --primary-color:#00558D;
+}
+body{font-family:system-ui, Arial, sans-serif;}
+a{color:var(--primary-color);}
